@@ -41,6 +41,9 @@ Project ini dibuat untuk memenuhi tugas Project Akhir mata kuliah Sistem Operasi
 6. Logging: Menyimpan catatan aktivitas pemantauan.
 7. Visualization: Menampilkan hasil pemantauan dalam bentuk visualisasi.
 
+### Link Vidio YT
+https://youtu.be/DjYVCtjFHBw
+
 ### Cara Menjalankan
 1. Clone repository: `git clone <URL_REPOSITORY>`
 2. Masuk ke folder proyek: `cd monitoringresource-linux-tim1`
